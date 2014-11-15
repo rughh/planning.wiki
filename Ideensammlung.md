@@ -25,6 +25,8 @@ Themen, Vortragende, Veranstaltungsideen - alles was (noch) nicht für den issue
 * hatten wir im Oktober 2013 und zu Peters Abschied Januar 2014
 
 ## SEO
+* Anke würde was dazu vorstellen (via @titanoboa)
+
 ## Lotus
 * http://www.heise.de/newsticker/meldung/MVC-Ruby-Framework-Lotus-veroeffentlicht-2237116.html
 * gab auch einen Workshop beim eurucamp
@@ -37,4 +39,8 @@ Themen, Vortragende, Veranstaltungsideen - alles was (noch) nicht für den issue
 ### Weitere Ideen
 * http://www.adhearsion.com/ Adhearsion is a full-featured framework for the development of applications which interact with or control voice communications.
 * http://guerilla-di.org/ movie post production processing
+
+## Datenbanken
+* NoSQL: riak @ xing, couchdb @ wlw 
+
 
