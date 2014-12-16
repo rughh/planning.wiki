@@ -14,6 +14,9 @@ Themen, Vortragende, Veranstaltungsideen - alles was (noch) nicht für den issue
 * hatten wir zuletzt im Oktober 2012 mit Cocoaheads zusammen
 
 ## CDN
+* HTTP Header 1,2,3
+* (und warum fastly sehr sehr geil ist)
+
 ## Devops
 * config manamgement / puppet / chef
 * generelle Idee von devops
