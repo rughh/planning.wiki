@@ -9,5 +9,8 @@ Die Orga sollte vor dem Treffen diese Dinge abklären:
 * [ ] Q&A
 
       Dürfen nach dem Vortrag Fragen gestellt werden? In welcher Sprache? Die Orga achtet auf eine Timebox für Q&A.
+* [ ] onruby
+
+      Kurze Vortragsankündigung auf http://hamburg.onruby.de/topics/new (inkl. Angaben zum Thema Sprache)
 
 (fehlende Dinge bitte ergänzen)
