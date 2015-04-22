@@ -1,7 +1,6 @@
 # Ideensammlung
 Themen, Vortragende, Veranstaltungsideen - alles was (noch) nicht für den issuetracker ist
 ## Programmiersprachen
-* Rust
 
 ## Community Management
 * @skade ist angefragt, klappt aber nicht mehr in 2014, und wir bräuchten ein Sofa
