@@ -42,4 +42,7 @@ Themen, Vortragende, Veranstaltungsideen - alles was (noch) nicht für den issue
 ## Datenbanken
 * NoSQL: riak @ xing, couchdb @ wlw 
 
+## Misc
+* data context interaction (DCI) on Rails ( @titanoboa findet evntl. nen speaker bei p&b)
+
 
