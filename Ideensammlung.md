@@ -1,6 +1,7 @@
 # Ideensammlung
 Themen, Vortragende, Veranstaltungsideen - alles was (noch) nicht für den issuetracker ist
 ## Programmiersprachen
+* Elm siehe https://github.com/rughh/planning/issues/21
 
 ## Community Management
 * @skade ist angefragt, klappt aber nicht mehr in 2014, und wir bräuchten ein Sofa
